@@ -1,0 +1,24 @@
+{
+ "command": "three_way",
+ "version": "v4",
+ "commit": "3b3df8cee09282bab939091eda9a62e507401041",
+ "files_sha256": {
+  "8.2_alpha.csv": "e49e0083bf66e91b5cef6b097828aeaea1038e2512ada02974779e507241e7de",
+  "8.2_alpha.md": "a8ef31e1cde161d2969ba14c81baf1c387a91e047aad7e34b10818f24d785293",
+  "8.2_three_way.csv": "8caaf2203671e7cc78865d25d2c163241ac17cb29c6c561e43ea82ebc8e89dd1",
+  "8.2_three_way.md": "9ca7dede5c5b727eb55424fb294218a3d96e3b34029a7821b37afb488f1db1f5",
+  "README.md": "69b8f5eb176880cfe32325c6ce3565dc71d004782a172b8a8ca395760ff22f86",
+  "three_way.json": "93e975c3de01e1325987c3db263f8a117524791dbeb48620e9c58503c9be2208"
+ },
+ "run_id": "main-20261124T223051Z",
+ "second_sha256": "00d02535c99344c3d61d9ee5b738230b57029b23b9c8e311c480a4483659efdf",
+ "documents": 40,
+ "criteria": [
+  "A1",
+  "A4",
+  "A5",
+  "A6",
+  "C1"
+ ],
+ "result_sha256": "93e975c3de01e1325987c3db263f8a117524791dbeb48620e9c58503c9be2208"
+}

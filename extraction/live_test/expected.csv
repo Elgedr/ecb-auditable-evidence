@@ -1,0 +1,21 @@
+document,sentence,kind,criterion,tree_path,label,attribution_type,reason,note
+A,S1,claim,C1,L1.2 > L2b.3,leaning_cut,ecb_governor_named,,"Berg argues a cut, no force or size; S7 places her as an NCB head"
+A,S2,claim,A1,L1.3 > L2c.1,leaning_cut,ecb_governor_named,,"target reached earlier than projected; L1.6 > L2e.3 also arguable"
+A,S3,claim,A5,L1.2 > L2b.6,leaning_cut,external_named,,"wage growth slowed, no implication; statistics office as the named source (journalist arguable)"
+A,S4,claim,A5,L1.2 > L2b.6,leaning_cut,ecb_governor_named,,"further moderation; margins absorbing costs could make it L2b.1 (disinflationary)"
+A,S5,exclusion,,,,,Reuters poll,"economists polled on the decision; analyst expectation also fits"
+A,S6,exclusion,,,,,market or analyst expectation of the rate path or decision,
+A,S7,none,,,,,,"her past votes recited as background"
+A,S8,none,,,,,,"the sentence with no claim"
+A,S9,exclusion,,,,,refusal to comment (§8 count),
+B,S1,claim,C1,L1.3,neutral,ecb_source_unnamed,,"policymakers inclined to hold, via sources"
+B,S2,claim,A2,L1.1 > L2a.1,hike_supporting,ecb_source_unnamed,,"core sticky, services named as the persistent driver"
+B,S3,claim,A5,L1.1 > L2a.5,leaning_hike,ecb_source_unnamed,,"labour market remains tight"
+B,S3,claim,C1,L1.3,neutral,ecb_source_unnamed,,"argued against a further cut: hold; A5 has no hold branch (§3 step 11)"
+B,S4,claim,A5,L1.1 > L2a.5,leaning_hike,journalist,,"record-low unemployment, no implication; official data as fact (external_named arguable)"
+B,S5,claim,C1,L1.3,neutral,ecb_governor_named,,"wait before moving again: maintain; Governing Council member, board or governor not stated"
+B,S6,claim,B1,L1.4 > L2c.3,neutral,ecb_governor_named,,"whether earlier cuts still pass through to lending: uncertain, no lean"
+B,S6,claim,C1,L1.3,neutral,ecb_governor_named,,"a pause argued; B1's uncertain node has no stance branch (§3 step 11)"
+B,S7,exclusion,,,,,market or analyst expectation of the rate path or decision,
+B,S8,exclusion,,,,,refusal to comment (§8 count),
+B,S9,none,,,,,,"the euro's level, a market move with no change"

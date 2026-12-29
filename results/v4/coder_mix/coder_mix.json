@@ -1,0 +1,54 @@
+{
+ "seed": 94,
+ "mixes": 1000,
+ "meetings": {
+  "2022-10-27": {
+   "mixes": 1000,
+   "blocks_differing": 27,
+   "p05": 0.60978,
+   "p95": 0.903535,
+   "share_modal_differs": 0.001,
+   "rung2": 0.8589,
+   "rung2b": 0.7175,
+   "rung3": 0.0,
+   "rung2b_percentile": 0.389,
+   "rung3_percentile": 0.0
+  },
+  "2024-07-18": {
+   "mixes": 1000,
+   "blocks_differing": 47,
+   "p05": 0.962495,
+   "p95": 0.986,
+   "share_modal_differs": 0.0,
+   "rung2": 0.9776,
+   "rung2b": 0.9755,
+   "rung3": 1.0,
+   "rung2b_percentile": 0.45,
+   "rung3_percentile": 1.0
+  },
+  "2024-10-17": {
+   "mixes": 1000,
+   "blocks_differing": 24,
+   "p05": 0.24816,
+   "p95": 0.71931,
+   "share_modal_differs": 0.498,
+   "rung2": 0.7113,
+   "rung2b": 0.4874,
+   "rung3": 0.0471,
+   "rung2b_percentile": 0.462,
+   "rung3_percentile": 0.0
+  },
+  "2026-09-10": {
+   "mixes": 1000,
+   "blocks_differing": 50,
+   "p05": 0.039495,
+   "p95": 0.38902,
+   "share_modal_differs": 0.015,
+   "rung2": 0.1905,
+   "rung2b": 0.1946,
+   "rung3": 0.1306,
+   "rung2b_percentile": 0.657,
+   "rung3_percentile": 0.439
+  }
+ }
+}

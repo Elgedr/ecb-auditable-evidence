@@ -1,0 +1,13 @@
+Meeting,Realised decision,Contested,Change,Modal decision (rung 2 / rung 3),Acceptability of realised decision (rung 2 / rung 3),Difference (rung 3 − rung 2),Brier score (rung 2 / rung 3),Near-tie in rung 2
+2022-10-27,Hike (+75),no,no,hike / hold,0.859 / 0.000,-0.859,0.040 / 1.664,no
+2023-09-14 †,Hike (+25),yes,no,hold / hold,0.004 / 0.002,-0.003,1.978 / 1.994,no
+2024-03-07,Hold,no,no,hold / hold,0.803 / 1.000,0.197,0.073 / 0.000,no
+2024-07-18,Hold,no,yes,hold / hold,0.978 / 1.000,0.022,0.001 / 0.000,no
+2024-09-12,Cut (−25),no,yes,hold / hold,0.411 / 0.000,-0.411,0.695 / 2.000,no
+2024-10-17,Cut (−25),yes,no,cut / hold,0.711 / 0.047,-0.664,0.167 / 1.816,no
+2026-04-30,Hold,yes,no,hold / hold,0.921 / 0.967,0.045,0.010 / 0.002,no
+2026-09-10,Hike (+25),no,yes,hold / hold,0.191 / 0.131,-0.060,1.252 / 1.512,no
+All eight,,,,same at 6 of 8,,mean signed -0.216; mean absolute 0.283,0.527 / 1.123,0
+Without †,,,,same at 5 of 7,,mean signed -0.247; mean absolute 0.323,0.320 / 0.999,0
+Change meetings (3),,,,,mean 0.526 / 0.377,-0.149,0.649 / 1.171,
+Continuation meetings (5),,,,,mean 0.660 / 0.403,-0.257,0.454 / 1.095,

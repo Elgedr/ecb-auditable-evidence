@@ -1,0 +1,1824 @@
+{
+ "design_sha256": "eefaf7c946af0992d6e129e0cf291968f7ecb7965268235f333774622b0ab5b6",
+ "script_sha256": "79f3d10adcbc87ee932d906242a163c3fae926fa31d4acad06edf085cbad85bb",
+ "artefacts_commit": "f98653e6c7fc7b9a7f6bbd5cf89b3811098321a4",
+ "python": "3.10.12",
+ "numpy": "2.2.6",
+ "run_id": "main-20261124T223051Z",
+ "draws_n": 10000,
+ "verification": {
+  "rung 2, 8 meetings, max deviation": 0.0,
+  "rung 3, 34 meetings, max deviation": 0.0,
+  "leading criteria equal": true,
+  "rung 3 pre-deadline, 24 meetings, max deviation": 0.0,
+  "rung 2 pre-deadline, 6 meetings, max deviation": 0.0,
+  "leaning full, both arms, max deviation": 0.0,
+  "leaning full, modal decisions equal": true,
+  "Table 11 counts": {
+   "miss": 214,
+   "extra": 136,
+   "extra, other": 5,
+   "criterion": 57,
+   "attribution": 55,
+   "side": 59,
+   "grade": 51
+  }
+ },
+ "B1": {
+  "per_meeting": {
+   "2022-10-27": {
+    "decision": "hike",
+    "rung2": 0.8589,
+    "rung3": 0.0,
+    "difference": -0.8589,
+    "shapley": {
+     "miss": -0.3136083333333333,
+     "extra": -0.060456666666666665,
+     "criterion": -0.5033066666666668,
+     "side": -0.01816499999999999,
+     "grade": 0.03867666666666668,
+     "attribution": -0.002040000000000013
+    },
+    "modal_rung2": "hike",
+    "modal_rung3": "hold",
+    "alone": {
+     "miss": {
+      "realised": 0.5815,
+      "modal": "hike"
+     },
+     "extra": {
+      "realised": 0.8004,
+      "modal": "hike"
+     },
+     "criterion": {
+      "realised": 0.3922,
+      "modal": "hold"
+     },
+     "side": {
+      "realised": 0.8403,
+      "modal": "hike"
+     },
+     "grade": {
+      "realised": 0.877,
+      "modal": "hike"
+     },
+     "attribution": {
+      "realised": 0.8579,
+      "modal": "hike"
+     }
+    },
+    "all_but": {
+     "miss": {
+      "realised": 0.2958,
+      "modal": "hold"
+     },
+     "extra": {
+      "realised": 0.0,
+      "modal": "hold"
+     },
+     "criterion": {
+      "realised": 0.5084,
+      "modal": "hike"
+     },
+     "side": {
+      "realised": 0.0,
+      "modal": "hold"
+     },
+     "grade": {
+      "realised": 0.0,
+      "modal": "hold"
+     },
+     "attribution": {
+      "realised": 0.0,
+      "modal": "hold"
+     }
+    }
+   },
+   "2023-09-14": {
+    "decision": "hike",
+    "rung2": 0.0045,
+    "rung3": 0.0016,
+    "difference": -0.0029,
+    "shapley": {
+     "miss": 0.007195,
+     "extra": 0.002836666666666667,
+     "criterion": 0.00882,
+     "side": 0.019648333333333334,
+     "grade": -0.0457,
+     "attribution": 0.004299999999999999
+    },
+    "modal_rung2": "hold",
+    "modal_rung3": "hold",
+    "alone": {
+     "miss": {
+      "realised": 0.006,
+      "modal": "hold"
+     },
+     "extra": {
+      "realised": 0.0087,
+      "modal": "hold"
+     },
+     "criterion": {
+      "realised": 0.0092,
+      "modal": "hold"
+     },
+     "side": {
+      "realised": 0.0237,
+      "modal": "hold"
+     },
+     "grade": {
+      "realised": 0.0,
+      "modal": "hold"
+     },
+     "attribution": {
+      "realised": 0.0066,
+      "modal": "hold"
+     }
+    },
+    "all_but": {
+     "miss": {
+      "realised": 0.0014,
+      "modal": "hold"
+     },
+     "extra": {
+      "realised": 0.0,
+      "modal": "hold"
+     },
+     "criterion": {
+      "realised": 0.0,
+      "modal": "hold"
+     },
+     "side": {
+      "realised": 0.0005,
+      "modal": "hold"
+     },
+     "grade": {
+      "realised": 0.1216,
+      "modal": "hold"
+     },
+     "attribution": {
+      "realised": 0.0024,
+      "modal": "hold"
+     }
+    }
+   },
+   "2024-03-07": {
+    "decision": "hold",
+    "rung2": 0.803,
+    "rung3": 1.0,
+    "difference": 0.19699999999999995,
+    "shapley": {
+     "miss": -0.027708333333333345,
+     "extra": 0.017189999999999987,
+     "criterion": 0.14345499999999994,
+     "side": -0.002759999999999994,
+     "grade": 0.07063499999999999,
+     "attribution": -0.003811666666666673
+    },
+    "modal_rung2": "hold",
+    "modal_rung3": "hold",
+    "alone": {
+     "miss": {
+      "realised": 0.715,
+      "modal": "hold"
+     },
+     "extra": {
+      "realised": 0.8328,
+      "modal": "hold"
+     },
+     "criterion": {
+      "realised": 0.9803,
+      "modal": "hold"
+     },
+     "side": {
+      "realised": 0.7989,
+      "modal": "hold"
+     },
+     "grade": {
+      "realised": 0.9271,
+      "modal": "hold"
+     },
+     "attribution": {
+      "realised": 0.7956,
+      "modal": "hold"
+     }
+    },
+    "all_but": {
+     "miss": {
+      "realised": 1.0,
+      "modal": "hold"
+     },
+     "extra": {
+      "realised": 1.0,
+      "modal": "hold"
+     },
+     "criterion": {
+      "realised": 0.894,
+      "modal": "hold"
+     },
+     "side": {
+      "realised": 1.0,
+      "modal": "hold"
+     },
+     "grade": {
+      "realised": 0.9876,
+      "modal": "hold"
+     },
+     "attribution": {
+      "realised": 1.0,
+      "modal": "hold"
+     }
+    }
+   },
+   "2024-07-18": {
+    "decision": "hold",
+    "rung2": 0.9776,
+    "rung3": 1.0,
+    "difference": 0.022399999999999975,
+    "shapley": {
+     "miss": -0.006811666666666668,
+     "extra": 0.011371666666666658,
+     "criterion": 0.005518333333333341,
+     "side": 0.0017049999999999934,
+     "grade": 0.009473333333333321,
+     "attribution": 0.0011433333333333313
+    },
+    "modal_rung2": "hold",
+    "modal_rung3": "hold",
+    "alone": {
+     "miss": {
+      "realised": 0.9487,
+      "modal": "hold"
+     },
+     "extra": {
+      "realised": 0.9981,
+      "modal": "hold"
+     },
+     "criterion": {
+      "realised": 0.9897,
+      "modal": "hold"
+     },
+     "side": {
+      "realised": 0.9813,
+      "modal": "hold"
+     },
+     "grade": {
+      "realised": 0.9982,
+      "modal": "hold"
+     },
+     "attribution": {
+      "realised": 0.98,
+      "modal": "hold"
+     }
+    },
+    "all_but": {
+     "miss": {
+      "realised": 1.0,
+      "modal": "hold"
+     },
+     "extra": {
+      "realised": 0.9966,
+      "modal": "hold"
+     },
+     "criterion": {
+      "realised": 1.0,
+      "modal": "hold"
+     },
+     "side": {
+      "realised": 1.0,
+      "modal": "hold"
+     },
+     "grade": {
+      "realised": 0.9999,
+      "modal": "hold"
+     },
+     "attribution": {
+      "realised": 1.0,
+      "modal": "hold"
+     }
+    }
+   },
+   "2024-09-12": {
+    "decision": "cut",
+    "rung2": 0.4107,
+    "rung3": 0.0,
+    "difference": -0.4107,
+    "shapley": {
+     "miss": 0.08882333333333334,
+     "extra": -0.040631666666666656,
+     "criterion": 0.11469499999999999,
+     "side": -0.0009816666666666689,
+     "grade": -0.5112666666666666,
+     "attribution": -0.061338333333333335
+    },
+    "modal_rung2": "hold",
+    "modal_rung3": "hold",
+    "alone": {
+     "miss": {
+      "realised": 0.5994,
+      "modal": "cut"
+     },
+     "extra": {
+      "realised": 0.3188,
+      "modal": "hold"
+     },
+     "criterion": {
+      "realised": 0.6673,
+      "modal": "cut"
+     },
+     "side": {
+      "realised": 0.3734,
+      "modal": "hold"
+     },
+     "grade": {
+      "realised": 0.0,
+      "modal": "hold"
+     },
+     "attribution": {
+      "realised": 0.2738,
+      "modal": "hold"
+     }
+    },
+    "all_but": {
+     "miss": {
+      "realised": 0.0,
+      "modal": "hold"
+     },
+     "extra": {
+      "realised": 0.0,
+      "modal": "hold"
+     },
+     "criterion": {
+      "realised": 0.0,
+      "modal": "hold"
+     },
+     "side": {
+      "realised": 0.0,
+      "modal": "hold"
+     },
+     "grade": {
+      "realised": 0.6387,
+      "modal": "cut"
+     },
+     "attribution": {
+      "realised": 0.0,
+      "modal": "hold"
+     }
+    }
+   },
+   "2024-10-17": {
+    "decision": "cut",
+    "rung2": 0.7113,
+    "rung3": 0.0471,
+    "difference": -0.6642,
+    "shapley": {
+     "miss": -0.025359999999999994,
+     "extra": -0.4215850000000001,
+     "criterion": -0.005318333333333345,
+     "side": 0.025371666666666678,
+     "grade": -0.21909499999999996,
+     "attribution": -0.01821333333333335
+    },
+    "modal_rung2": "cut",
+    "modal_rung3": "hold",
+    "alone": {
+     "miss": {
+      "realised": 0.6914,
+      "modal": "cut"
+     },
+     "extra": {
+      "realised": 0.2719,
+      "modal": "hold"
+     },
+     "criterion": {
+      "realised": 0.707,
+      "modal": "cut"
+     },
+     "side": {
+      "realised": 0.7355,
+      "modal": "cut"
+     },
+     "grade": {
+      "realised": 0.5219,
+      "modal": "cut"
+     },
+     "attribution": {
+      "realised": 0.696,
+      "modal": "cut"
+     }
+    },
+    "all_but": {
+     "miss": {
+      "realised": 0.0682,
+      "modal": "hold"
+     },
+     "extra": {
+      "realised": 0.4366,
+      "modal": "hold"
+     },
+     "criterion": {
+      "realised": 0.0505,
+      "modal": "hold"
+     },
+     "side": {
+      "realised": 0.0348,
+      "modal": "hold"
+     },
+     "grade": {
+      "realised": 0.2856,
+      "modal": "hold"
+     },
+     "attribution": {
+      "realised": 0.0523,
+      "modal": "hold"
+     }
+    }
+   },
+   "2026-04-30": {
+    "decision": "hold",
+    "rung2": 0.9215,
+    "rung3": 0.967,
+    "difference": 0.045499999999999985,
+    "shapley": {
+     "miss": -0.10426000000000005,
+     "extra": 0.11640666666666666,
+     "criterion": 0.014291666666666654,
+     "side": -0.03973333333333334,
+     "grade": 0.04472333333333333,
+     "attribution": 0.01407166666666666
+    },
+    "modal_rung2": "hold",
+    "modal_rung3": "hold",
+    "alone": {
+     "miss": {
+      "realised": 0.7288,
+      "modal": "hold"
+     },
+     "extra": {
+      "realised": 0.9533,
+      "modal": "hold"
+     },
+     "criterion": {
+      "realised": 0.974,
+      "modal": "hold"
+     },
+     "side": {
+      "realised": 0.8971,
+      "modal": "hold"
+     },
+     "grade": {
+      "realised": 0.9847,
+      "modal": "hold"
+     },
+     "attribution": {
+      "realised": 0.9215,
+      "modal": "hold"
+     }
+    },
+    "all_but": {
+     "miss": {
+      "realised": 0.9999,
+      "modal": "hold"
+     },
+     "extra": {
+      "realised": 0.7078,
+      "modal": "hold"
+     },
+     "criterion": {
+      "realised": 0.9953,
+      "modal": "hold"
+     },
+     "side": {
+      "realised": 0.9996,
+      "modal": "hold"
+     },
+     "grade": {
+      "realised": 0.9738,
+      "modal": "hold"
+     },
+     "attribution": {
+      "realised": 0.9101,
+      "modal": "hold"
+     }
+    }
+   },
+   "2026-09-10": {
+    "decision": "hike",
+    "rung2": 0.1905,
+    "rung3": 0.1306,
+    "difference": -0.05990000000000001,
+    "shapley": {
+     "miss": 0.138045,
+     "extra": -0.05380333333333334,
+     "criterion": 0.022975,
+     "side": -0.024581666666666682,
+     "grade": -0.17962000000000003,
+     "attribution": 0.03708500000000001
+    },
+    "modal_rung2": "hold",
+    "modal_rung3": "hold",
+    "alone": {
+     "miss": {
+      "realised": 0.4119,
+      "modal": "hold"
+     },
+     "extra": {
+      "realised": 0.0875,
+      "modal": "hold"
+     },
+     "criterion": {
+      "realised": 0.1868,
+      "modal": "hold"
+     },
+     "side": {
+      "realised": 0.1005,
+      "modal": "hold"
+     },
+     "grade": {
+      "realised": 0.0356,
+      "modal": "hold"
+     },
+     "attribution": {
+      "realised": 0.2467,
+      "modal": "hold"
+     }
+    },
+    "all_but": {
+     "miss": {
+      "realised": 0.0428,
+      "modal": "hold"
+     },
+     "extra": {
+      "realised": 0.1282,
+      "modal": "hold"
+     },
+     "criterion": {
+      "realised": 0.1065,
+      "modal": "hold"
+     },
+     "side": {
+      "realised": 0.1076,
+      "modal": "hold"
+     },
+     "grade": {
+      "realised": 0.3742,
+      "modal": "hold"
+     },
+     "attribution": {
+      "realised": 0.0858,
+      "modal": "hold"
+     }
+    }
+   }
+  },
+  "summary": {
+   "meetings": 8,
+   "moves": 5,
+   "holds": 3,
+   "mean_difference": {
+    "all": -0.21646250000000003,
+    "moves": -0.39932,
+    "holds": 0.08829999999999998,
+    "absolute": 0.2826875
+   },
+   "shapley_mean": {
+    "all": {
+     "miss": -0.030460625,
+     "extra": -0.05358395833333335,
+     "criterion": -0.024858750000000027,
+     "side": -0.004937083333333334,
+     "grade": -0.09902166666666666,
+     "attribution": -0.003600416666666672
+    },
+    "moves": {
+     "miss": -0.020980999999999993,
+     "extra": -0.11472800000000001,
+     "criterion": -0.07242700000000003,
+     "side": 0.00025833333333333405,
+     "grade": -0.18340099999999998,
+     "attribution": -0.00804133333333334
+    },
+    "holds": {
+     "miss": -0.04626000000000002,
+     "extra": 0.04832277777777777,
+     "criterion": 0.054421666666666646,
+     "side": -0.013596111111111114,
+     "grade": 0.041610555555555546,
+     "attribution": 0.003801111111111106
+    }
+   },
+   "absolute_share": {
+    "miss": -0.004234375000000009,
+    "extra": 0.08982604166666668,
+    "criterion": 0.06567500000000001,
+    "side": -0.0052600000000000025,
+    "grade": 0.13022958333333332,
+    "attribution": 0.006451250000000002
+   },
+   "absolute_share_sum": 0.2826875,
+   "alone": {
+    "miss": {
+     "same_modal_as_rung2": 7,
+     "mean_abs_from_rung2": 0.12731250000000002,
+     "mean_signed_from_rung2_moves": 0.022860000000000002
+    },
+    "extra": {
+     "same_modal_as_rung2": 7,
+     "mean_abs_from_rung2": 0.0973875,
+     "mean_signed_from_rung2_moves": -0.13772
+    },
+    "criterion": {
+     "same_modal_as_rung2": 6,
+     "mean_abs_from_rung2": 0.12223749999999999,
+     "mean_signed_from_rung2_moves": -0.042680000000000023
+    },
+    "side": {
+     "same_modal_as_rung2": 8,
+     "mean_abs_from_rung2": 0.02768749999999998,
+     "mean_signed_from_rung2_moves": -0.02049999999999999
+    },
+    "grade": {
+     "same_modal_as_rung2": 8,
+     "mean_abs_from_rung2": 0.1231875,
+     "mean_signed_from_rung2_moves": -0.14828000000000002
+    },
+    "attribution": {
+     "same_modal_as_rung2": 8,
+     "mean_abs_from_rung2": 0.027662500000000017,
+     "mean_signed_from_rung2_moves": -0.018980000000000025
+    }
+   },
+   "all_but": {
+    "miss": {
+     "same_modal_as_rung2": 6,
+     "mean_abs_from_rung2": 0.2581875,
+     "mean_signed_from_rung2_moves": -0.35353999999999997
+    },
+    "extra": {
+     "same_modal_as_rung2": 6,
+     "mean_abs_from_rung2": 0.2551,
+     "mean_signed_from_rung2_moves": -0.32222
+    },
+    "criterion": {
+     "same_modal_as_rung2": 7,
+     "mean_abs_from_rung2": 0.21221250000000003,
+     "mean_signed_from_rung2_moves": -0.30210000000000004
+    },
+    "side": {
+     "same_modal_as_rung2": 6,
+     "mean_abs_from_rung2": 0.29131250000000003,
+     "mean_signed_from_rung2_moves": -0.4066000000000001
+    },
+    "grade": {
+     "same_modal_as_rung2": 5,
+     "mean_abs_from_rung2": 0.259075,
+     "mean_signed_from_rung2_moves": -0.15116000000000002
+    },
+    "attribution": {
+     "same_modal_as_rung2": 6,
+     "mean_abs_from_rung2": 0.283275,
+     "mean_signed_from_rung2_moves": -0.40708
+    }
+   },
+   "groups": {
+    "detection (miss, extra)": {
+     "absolute_share": 0.08559166666666666,
+     "moves": -0.135709,
+     "holds": 0.0020627777777777467
+    },
+    "reading (criterion, side, grade, attribution)": {
+     "absolute_share": 0.19709583333333333,
+     "moves": -0.26361100000000004,
+     "holds": 0.08623722222222217
+    }
+   }
+  }
+ },
+ "B1b": {
+  "meetings": [
+   "2024-09-12",
+   "2024-10-17",
+   "2026-09-10"
+  ],
+  "per_meeting": {
+   "2024-09-12": {
+    "decision": "cut",
+    "rung2": 0.7014,
+    "rung3": 0.0,
+    "difference": -0.7014,
+    "shapley": {
+     "miss": -0.014811666666666673,
+     "extra": -0.04454166666666666,
+     "criterion": 0.11369166666666664,
+     "side": -0.006596666666666673,
+     "grade": -0.6837883333333333,
+     "attribution": -0.0653533333333333
+    },
+    "modal_rung2": "cut",
+    "modal_rung3": "hold",
+    "alone": {
+     "miss": {
+      "realised": 0.6756,
+      "modal": "cut"
+     },
+     "extra": {
+      "realised": 0.5973,
+      "modal": "cut"
+     },
+     "criterion": {
+      "realised": 0.9085,
+      "modal": "cut"
+     },
+     "side": {
+      "realised": 0.6142,
+      "modal": "cut"
+     },
+     "grade": {
+      "realised": 0.0005,
+      "modal": "hold"
+     },
+     "attribution": {
+      "realised": 0.5187,
+      "modal": "cut"
+     }
+    },
+    "all_but": {
+     "miss": {
+      "realised": 0.0,
+      "modal": "hold"
+     },
+     "extra": {
+      "realised": 0.0,
+      "modal": "hold"
+     },
+     "criterion": {
+      "realised": 0.0,
+      "modal": "hold"
+     },
+     "side": {
+      "realised": 0.0,
+      "modal": "hold"
+     },
+     "grade": {
+      "realised": 0.7376,
+      "modal": "cut"
+     },
+     "attribution": {
+      "realised": 0.0014,
+      "modal": "hold"
+     }
+    }
+   },
+   "2024-10-17": {
+    "decision": "cut",
+    "rung2": 0.6905,
+    "rung3": 0.0601,
+    "difference": -0.6304,
+    "shapley": {
+     "miss": -0.03901166666666666,
+     "extra": -0.43647833333333336,
+     "criterion": -0.011391666666666668,
+     "side": 0.04059666666666668,
+     "grade": -0.16475833333333334,
+     "attribution": -0.01935666666666667
+    },
+    "modal_rung2": "cut",
+    "modal_rung3": "hold",
+    "alone": {
+     "miss": {
+      "realised": 0.6531,
+      "modal": "cut"
+     },
+     "extra": {
+      "realised": 0.2433,
+      "modal": "hold"
+     },
+     "criterion": {
+      "realised": 0.6855,
+      "modal": "cut"
+     },
+     "side": {
+      "realised": 0.7258,
+      "modal": "cut"
+     },
+     "grade": {
+      "realised": 0.5516,
+      "modal": "cut"
+     },
+     "attribution": {
+      "realised": 0.6758,
+      "modal": "cut"
+     }
+    },
+    "all_but": {
+     "miss": {
+      "realised": 0.0979,
+      "modal": "hold"
+     },
+     "extra": {
+      "realised": 0.477,
+      "modal": "hold"
+     },
+     "criterion": {
+      "realised": 0.0727,
+      "modal": "hold"
+     },
+     "side": {
+      "realised": 0.0412,
+      "modal": "hold"
+     },
+     "grade": {
+      "realised": 0.2404,
+      "modal": "hold"
+     },
+     "attribution": {
+      "realised": 0.0673,
+      "modal": "hold"
+     }
+    }
+   },
+   "2026-09-10": {
+    "decision": "hike",
+    "rung2": 0.0478,
+    "rung3": 0.0146,
+    "difference": -0.0332,
+    "shapley": {
+     "miss": 0.022216666666666666,
+     "extra": -0.016528333333333332,
+     "criterion": -0.03923666666666668,
+     "side": -0.012560000000000002,
+     "grade": -0.0028916666666666674,
+     "attribution": 0.0158
+    },
+    "modal_rung2": "hold",
+    "modal_rung3": "hold",
+    "alone": {
+     "miss": {
+      "realised": 0.1008,
+      "modal": "hold"
+     },
+     "extra": {
+      "realised": 0.0137,
+      "modal": "hold"
+     },
+     "criterion": {
+      "realised": 0.0,
+      "modal": "hold"
+     },
+     "side": {
+      "realised": 0.0181,
+      "modal": "hold"
+     },
+     "grade": {
+      "realised": 0.0438,
+      "modal": "hold"
+     },
+     "attribution": {
+      "realised": 0.073,
+      "modal": "hold"
+     }
+    },
+    "all_but": {
+     "miss": {
+      "realised": 0.0035,
+      "modal": "hold"
+     },
+     "extra": {
+      "realised": 0.0108,
+      "modal": "hold"
+     },
+     "criterion": {
+      "realised": 0.0383,
+      "modal": "hold"
+     },
+     "side": {
+      "realised": 0.0099,
+      "modal": "hold"
+     },
+     "grade": {
+      "realised": 0.0168,
+      "modal": "hold"
+     },
+     "attribution": {
+      "realised": 0.0001,
+      "modal": "hold"
+     }
+    }
+   }
+  },
+  "documents": {
+   "2024-09-12": 7,
+   "2024-10-17": 7,
+   "2026-09-10": 7
+  }
+ },
+ "B2": {
+  "model": {
+   "rows": {
+    "2023-10-26": {
+     "decision": "hold",
+     "sma_modal": "hold",
+     "group": "hold",
+     "documents": 8,
+     "main": {
+      "modal": "hold",
+      "realised": 0.6875,
+      "brier": 0.1953125
+     },
+     "leaning_full": {
+      "modal": "cut",
+      "realised": 0.0594,
+      "brier": 1.76945672
+     },
+     "leaning_sampled": {
+      "modal": "hold",
+      "realised": 0.602,
+      "brier": 0.31680800000000003
+     }
+    },
+    "2023-12-14": {
+     "decision": "hold",
+     "sma_modal": "hold",
+     "group": "hold",
+     "documents": 9,
+     "main": {
+      "modal": "hold",
+      "realised": 0.9937,
+      "brier": 7.937999999999965e-05
+     },
+     "leaning_full": {
+      "modal": "cut",
+      "realised": 0.2126,
+      "brier": 0.98145446
+     },
+     "leaning_sampled": {
+      "modal": "hold",
+      "realised": 0.8287,
+      "brier": 0.04768778
+     }
+    },
+    "2024-01-25": {
+     "decision": "hold",
+     "sma_modal": "hold",
+     "group": "hold",
+     "documents": 9,
+     "main": {
+      "modal": "hold",
+      "realised": 0.9999,
+      "brier": 1.9999999999997797e-08
+     },
+     "leaning_full": {
+      "modal": "cut",
+      "realised": 0.0537,
+      "brier": 1.7214145800000002
+     },
+     "leaning_sampled": {
+      "modal": "hold",
+      "realised": 0.7486,
+      "brier": 0.12481543999999997
+     }
+    },
+    "2024-03-07": {
+     "decision": "hold",
+     "sma_modal": "hold",
+     "group": "hold",
+     "documents": 10,
+     "main": {
+      "modal": "hold",
+      "realised": 1.0,
+      "brier": 0.0
+     },
+     "leaning_full": {
+      "modal": "hike",
+      "realised": 0.0881,
+      "brier": 1.66057382
+     },
+     "leaning_sampled": {
+      "modal": "hold",
+      "realised": 0.7517,
+      "brier": 0.12315697999999997
+     }
+    },
+    "2024-04-11": {
+     "decision": "hold",
+     "sma_modal": "hold",
+     "group": "hold",
+     "documents": 5,
+     "main": {
+      "modal": "hold",
+      "realised": 0.5057,
+      "brier": 0.48866497999999997
+     },
+     "leaning_full": {
+      "modal": "cut",
+      "realised": 0.0351,
+      "brier": 1.6906158199999999
+     },
+     "leaning_sampled": {
+      "modal": "cut",
+      "realised": 0.4677,
+      "brier": 0.53711606
+     }
+    },
+    "2024-06-06": {
+     "decision": "cut",
+     "sma_modal": "cut",
+     "group": "move",
+     "documents": 8,
+     "main": {
+      "modal": "hold",
+      "realised": 0.0,
+      "brier": 2.0
+     },
+     "leaning_full": {
+      "modal": "hike",
+      "realised": 0.0052,
+      "brier": 1.79067194
+     },
+     "leaning_sampled": {
+      "modal": "hold",
+      "realised": 0.0002,
+      "brier": 1.59401256
+     },
+     "claims": {
+      "supporting_move": 0,
+      "leaning_move": 2,
+      "other_side": 5,
+      "neutral": 5,
+      "no_direction": 5
+     }
+    },
+    "2024-07-18": {
+     "decision": "hold",
+     "sma_modal": "hold",
+     "group": "hold",
+     "documents": 8,
+     "main": {
+      "modal": "hold",
+      "realised": 0.9774,
+      "brier": 0.001021519999999998
+     },
+     "leaning_full": {
+      "modal": "hold",
+      "realised": 0.6057,
+      "brier": 0.26131694
+     },
+     "leaning_sampled": {
+      "modal": "hold",
+      "realised": 0.9259,
+      "brier": 0.009776340000000008
+     }
+    },
+    "2024-09-12": {
+     "decision": "cut",
+     "sma_modal": "cut",
+     "group": "move",
+     "documents": 7,
+     "main": {
+      "modal": "hold",
+      "realised": 0.0,
+      "brier": 2.0
+     },
+     "leaning_full": {
+      "modal": "cut",
+      "realised": 0.9036,
+      "brier": 0.018566660000000006
+     },
+     "leaning_sampled": {
+      "modal": "hold",
+      "realised": 0.3169,
+      "brier": 0.8894816600000001
+     },
+     "claims": {
+      "supporting_move": 1,
+      "leaning_move": 34,
+      "other_side": 17,
+      "neutral": 16,
+      "no_direction": 3
+     }
+    },
+    "2024-10-17": {
+     "decision": "cut",
+     "sma_modal": "cut",
+     "group": "move",
+     "documents": 7,
+     "main": {
+      "modal": "hold",
+      "realised": 0.0601,
+      "brier": 1.7668240199999998
+     },
+     "leaning_full": {
+      "modal": "cut",
+      "realised": 0.8493,
+      "brier": 0.043935859999999986
+     },
+     "leaning_sampled": {
+      "modal": "hold",
+      "realised": 0.2509,
+      "brier": 1.12035734
+     },
+     "claims": {
+      "supporting_move": 5,
+      "leaning_move": 19,
+      "other_side": 6,
+      "neutral": 8,
+      "no_direction": 2
+     }
+    },
+    "2024-12-12": {
+     "decision": "cut",
+     "sma_modal": "cut",
+     "group": "move",
+     "documents": 10,
+     "main": {
+      "modal": "hold",
+      "realised": 0.0,
+      "brier": 2.0
+     },
+     "leaning_full": {
+      "modal": "cut",
+      "realised": 0.9241,
+      "brier": 0.008651339999999993
+     },
+     "leaning_sampled": {
+      "modal": "hold",
+      "realised": 0.2602,
+      "brier": 1.0815980600000001
+     },
+     "claims": {
+      "supporting_move": 2,
+      "leaning_move": 38,
+      "other_side": 3,
+      "neutral": 11,
+      "no_direction": 14
+     }
+    },
+    "2025-01-30": {
+     "decision": "cut",
+     "sma_modal": "cut",
+     "group": "move",
+     "documents": 5,
+     "main": {
+      "modal": "hold",
+      "realised": 0.0331,
+      "brier": 1.69442066
+     },
+     "leaning_full": {
+      "modal": "cut",
+      "realised": 0.5056,
+      "brier": 0.43778695999999995
+     },
+     "leaning_sampled": {
+      "modal": "hold",
+      "realised": 0.1578,
+      "brier": 1.1780021400000003
+     },
+     "claims": {
+      "supporting_move": 1,
+      "leaning_move": 9,
+      "other_side": 5,
+      "neutral": 4,
+      "no_direction": 0
+     }
+    },
+    "2025-03-06": {
+     "decision": "cut",
+     "sma_modal": "cut",
+     "group": "move",
+     "documents": 8,
+     "main": {
+      "modal": "hold",
+      "realised": 0.0,
+      "brier": 1.976288
+     },
+     "leaning_full": {
+      "modal": "hold",
+      "realised": 0.2195,
+      "brier": 0.9197655
+     },
+     "leaning_sampled": {
+      "modal": "hold",
+      "realised": 0.0395,
+      "brier": 1.7097070200000002
+     },
+     "claims": {
+      "supporting_move": 2,
+      "leaning_move": 8,
+      "other_side": 12,
+      "neutral": 12,
+      "no_direction": 1
+     }
+    },
+    "2025-04-17": {
+     "decision": "cut",
+     "sma_modal": "cut",
+     "group": "move",
+     "documents": 7,
+     "main": {
+      "modal": "hold",
+      "realised": 0.0458,
+      "brier": 1.7748970400000001
+     },
+     "leaning_full": {
+      "modal": "cut",
+      "realised": 0.7209,
+      "brier": 0.13386534
+     },
+     "leaning_sampled": {
+      "modal": "hold",
+      "realised": 0.2292,
+      "brier": 1.08154346
+     },
+     "claims": {
+      "supporting_move": 3,
+      "leaning_move": 24,
+      "other_side": 17,
+      "neutral": 9,
+      "no_direction": 4
+     }
+    },
+    "2025-06-05": {
+     "decision": "cut",
+     "sma_modal": "cut",
+     "group": "move",
+     "documents": 8,
+     "main": {
+      "modal": "hold",
+      "realised": 0.0001,
+      "brier": 1.9996000200000001
+     },
+     "leaning_full": {
+      "modal": "cut",
+      "realised": 0.9477,
+      "brier": 0.0054187800000000015
+     },
+     "leaning_sampled": {
+      "modal": "hold",
+      "realised": 0.315,
+      "brier": 0.9182190200000001
+     },
+     "claims": {
+      "supporting_move": 1,
+      "leaning_move": 20,
+      "other_side": 4,
+      "neutral": 11,
+      "no_direction": 3
+     }
+    },
+    "2025-07-24": {
+     "decision": "hold",
+     "sma_modal": "hold",
+     "group": "hold",
+     "documents": 8,
+     "main": {
+      "modal": "hold",
+      "realised": 1.0,
+      "brier": 0.0
+     },
+     "leaning_full": {
+      "modal": "hold",
+      "realised": 0.491,
+      "brier": 0.45184718
+     },
+     "leaning_sampled": {
+      "modal": "hold",
+      "realised": 0.9265,
+      "brier": 0.0094815
+     }
+    },
+    "2025-09-11": {
+     "decision": "hold",
+     "sma_modal": "hold",
+     "group": "hold",
+     "documents": 6,
+     "main": {
+      "modal": "hold",
+      "realised": 1.0,
+      "brier": 0.0
+     },
+     "leaning_full": {
+      "modal": "hike",
+      "realised": 0.3633,
+      "brier": 0.73564334
+     },
+     "leaning_sampled": {
+      "modal": "hold",
+      "realised": 0.8997,
+      "brier": 0.01860973999999999
+     }
+    },
+    "2025-10-30": {
+     "decision": "hold",
+     "sma_modal": "hold",
+     "group": "hold",
+     "documents": 8,
+     "main": {
+      "modal": "hold",
+      "realised": 1.0,
+      "brier": 0.0
+     },
+     "leaning_full": {
+      "modal": "cut",
+      "realised": 0.3599,
+      "brier": 0.65058446
+     },
+     "leaning_sampled": {
+      "modal": "hold",
+      "realised": 0.8964,
+      "brier": 0.017270720000000003
+     }
+    },
+    "2025-12-18": {
+     "decision": "hold",
+     "sma_modal": "hold",
+     "group": "hold",
+     "documents": 8,
+     "main": {
+      "modal": "hold",
+      "realised": 1.0,
+      "brier": 0.0
+     },
+     "leaning_full": {
+      "modal": "cut",
+      "realised": 0.2914,
+      "brier": 0.8459652599999999
+     },
+     "leaning_sampled": {
+      "modal": "hold",
+      "realised": 0.8842,
+      "brier": 0.023203440000000002
+     }
+    },
+    "2026-02-05": {
+     "decision": "hold",
+     "sma_modal": "hold",
+     "group": "hold",
+     "documents": 8,
+     "main": {
+      "modal": "hold",
+      "realised": 1.0,
+      "brier": 0.0
+     },
+     "leaning_full": {
+      "modal": "cut",
+      "realised": 0.3128,
+      "brier": 0.7364028800000001
+     },
+     "leaning_sampled": {
+      "modal": "hold",
+      "realised": 0.8741,
+      "brier": 0.02489486
+     }
+    },
+    "2026-03-19": {
+     "decision": "hold",
+     "sma_modal": "hold",
+     "group": "hold",
+     "documents": 6,
+     "main": {
+      "modal": "hold",
+      "realised": 1.0,
+      "brier": 0.0
+     },
+     "leaning_full": {
+      "modal": "hike",
+      "realised": 0.3431,
+      "brier": 0.6704104200000001
+     },
+     "leaning_sampled": {
+      "modal": "hold",
+      "realised": 0.8903,
+      "brier": 0.018945780000000002
+     }
+    },
+    "2026-04-30": {
+     "decision": "hold",
+     "sma_modal": "hold",
+     "group": "hold",
+     "documents": 8,
+     "main": {
+      "modal": "hold",
+      "realised": 0.8242,
+      "brier": 0.06181127999999999
+     },
+     "leaning_full": {
+      "modal": "hike",
+      "realised": 0.0,
+      "brier": 1.9198944800000002
+     },
+     "leaning_sampled": {
+      "modal": "hold",
+      "realised": 0.54,
+      "brier": 0.40993601999999996
+     }
+    },
+    "2026-06-11": {
+     "decision": "hike",
+     "sma_modal": "hike",
+     "group": "move",
+     "documents": 7,
+     "main": {
+      "modal": "hold",
+      "realised": 0.0143,
+      "brier": 1.8808827799999999
+     },
+     "leaning_full": {
+      "modal": "hike",
+      "realised": 0.7393,
+      "brier": 0.11218554000000001
+     },
+     "leaning_sampled": {
+      "modal": "hold",
+      "realised": 0.2234,
+      "brier": 1.09673736
+     },
+     "claims": {
+      "supporting_move": 4,
+      "leaning_move": 12,
+      "other_side": 14,
+      "neutral": 4,
+      "no_direction": 5
+     }
+    },
+    "2026-07-23": {
+     "decision": "hold",
+     "sma_modal": "hold",
+     "group": "hold",
+     "documents": 10,
+     "main": {
+      "modal": "hold",
+      "realised": 1.0,
+      "brier": 0.0
+     },
+     "leaning_full": {
+      "modal": "hike",
+      "realised": 0.1089,
+      "brier": 1.49225442
+     },
+     "leaning_sampled": {
+      "modal": "hold",
+      "realised": 0.7769,
+      "brier": 0.09400585999999998
+     }
+    },
+    "2026-09-10": {
+     "decision": "hike",
+     "sma_modal": "hike",
+     "group": "move",
+     "documents": 7,
+     "main": {
+      "modal": "hold",
+      "realised": 0.0146,
+      "brier": 1.9420263200000003
+     },
+     "leaning_full": {
+      "modal": "hike",
+      "realised": 0.8185,
+      "brier": 0.06456877999999999
+     },
+     "leaning_sampled": {
+      "modal": "hold",
+      "realised": 0.2151,
+      "brier": 1.19106326
+     },
+     "claims": {
+      "supporting_move": 4,
+      "leaning_move": 19,
+      "other_side": 13,
+      "neutral": 10,
+      "no_direction": 3
+     }
+    }
+   },
+   "summary": {
+    "move": {
+     "meetings": 10,
+     "main": {
+      "gives_sma_modal": 0,
+      "mean_brier": 1.9034938840000002
+     },
+     "leaning_full": {
+      "gives_sma_modal": 8,
+      "mean_brier": 0.3535416699999999
+     },
+     "leaning_sampled": {
+      "gives_sma_modal": 0,
+      "mean_brier": 1.1860721880000002
+     }
+    },
+    "hold": {
+     "meetings": 14,
+     "main": {
+      "gives_sma_modal": 14,
+      "mean_brier": 0.05334926285714286
+     },
+     "leaning_full": {
+      "gives_sma_modal": 2,
+      "mean_brier": 1.11341677
+     },
+     "leaning_sampled": {
+      "gives_sma_modal": 13,
+      "mean_brier": 0.12683632285714286
+     }
+    },
+    "all": {
+     "main": {
+      "mean_brier": 0.824242855
+     },
+     "leaning_full": {
+      "mean_brier": 0.7968021449999999
+     },
+     "leaning_sampled": {
+      "mean_brier": 0.5681846
+     }
+    },
+    "sma_mean_brier": 0.03559600147784426,
+    "claims_at_moves": {
+     "supporting_move": 23,
+     "leaning_move": 185,
+     "other_side": 96,
+     "neutral": 90,
+     "no_direction": 40
+    }
+   }
+  },
+  "gold": {
+   "rows": {
+    "2024-03-07": {
+     "decision": "hold",
+     "sma_modal": "hold",
+     "group": "hold",
+     "documents": 10,
+     "main": {
+      "modal": "hold",
+      "realised": 0.803,
+      "brier": 0.07349101999999999
+     },
+     "leaning_full": {
+      "modal": "hike",
+      "realised": 0.0578,
+      "brier": 1.61768174
+     },
+     "leaning_sampled": {
+      "modal": "hold",
+      "realised": 0.6393,
+      "brier": 0.24006678
+     }
+    },
+    "2024-07-18": {
+     "decision": "hold",
+     "sma_modal": "hold",
+     "group": "hold",
+     "documents": 8,
+     "main": {
+      "modal": "hold",
+      "realised": 0.8923,
+      "brier": 0.022859060000000004
+     },
+     "leaning_full": {
+      "modal": "hike",
+      "realised": 0.0584,
+      "brier": 1.34297312
+     },
+     "leaning_sampled": {
+      "modal": "hold",
+      "realised": 0.6936,
+      "brier": 0.14806952
+     }
+    },
+    "2024-09-12": {
+     "decision": "cut",
+     "sma_modal": "cut",
+     "group": "move",
+     "documents": 7,
+     "main": {
+      "modal": "cut",
+      "realised": 0.7014,
+      "brier": 0.17820455999999998
+     },
+     "leaning_full": {
+      "modal": "cut",
+      "realised": 0.9698,
+      "brier": 0.0013837400000000003
+     },
+     "leaning_sampled": {
+      "modal": "cut",
+      "realised": 0.6291,
+      "brier": 0.27183602
+     },
+     "claims": {
+      "supporting_move": 12,
+      "leaning_move": 24,
+      "other_side": 7,
+      "neutral": 11,
+      "no_direction": 6
+     }
+    },
+    "2024-10-17": {
+     "decision": "cut",
+     "sma_modal": "cut",
+     "group": "move",
+     "documents": 7,
+     "main": {
+      "modal": "cut",
+      "realised": 0.6905,
+      "brier": 0.1915805
+     },
+     "leaning_full": {
+      "modal": "cut",
+      "realised": 0.9728,
+      "brier": 0.00146888
+     },
+     "leaning_sampled": {
+      "modal": "cut",
+      "realised": 0.5983,
+      "brier": 0.31689013999999993
+     },
+     "claims": {
+      "supporting_move": 11,
+      "leaning_move": 19,
+      "other_side": 8,
+      "neutral": 8,
+      "no_direction": 5
+     }
+    },
+    "2026-04-30": {
+     "decision": "hold",
+     "sma_modal": "hold",
+     "group": "hold",
+     "documents": 8,
+     "main": {
+      "modal": "hold",
+      "realised": 0.9787,
+      "brier": 0.0009073799999999993
+     },
+     "leaning_full": {
+      "modal": "cut",
+      "realised": 0.0134,
+      "brier": 1.56222134
+     },
+     "leaning_sampled": {
+      "modal": "hold",
+      "realised": 0.6926,
+      "brier": 0.14803655999999998
+     }
+    },
+    "2026-09-10": {
+     "decision": "hike",
+     "sma_modal": "hike",
+     "group": "move",
+     "documents": 7,
+     "main": {
+      "modal": "hold",
+      "realised": 0.0478,
+      "brier": 1.60404824
+     },
+     "leaning_full": {
+      "modal": "cut",
+      "realised": 0.3676,
+      "brier": 0.7896226400000002
+     },
+     "leaning_sampled": {
+      "modal": "hold",
+      "realised": 0.131,
+      "brier": 1.2049414999999999
+     },
+     "claims": {
+      "supporting_move": 5,
+      "leaning_move": 18,
+      "other_side": 13,
+      "neutral": 17,
+      "no_direction": 3
+     }
+    }
+   },
+   "summary": {
+    "move": {
+     "meetings": 3,
+     "main": {
+      "gives_sma_modal": 2,
+      "mean_brier": 0.6579444333333333
+     },
+     "leaning_full": {
+      "gives_sma_modal": 2,
+      "mean_brier": 0.26415842000000006
+     },
+     "leaning_sampled": {
+      "gives_sma_modal": 2,
+      "mean_brier": 0.59788922
+     }
+    },
+    "hold": {
+     "meetings": 3,
+     "main": {
+      "gives_sma_modal": 3,
+      "mean_brier": 0.03241915333333333
+     },
+     "leaning_full": {
+      "gives_sma_modal": 0,
+      "mean_brier": 1.5076254
+     },
+     "leaning_sampled": {
+      "gives_sma_modal": 3,
+      "mean_brier": 0.17872428666666665
+     }
+    },
+    "all": {
+     "main": {
+      "mean_brier": 0.3451817933333334
+     },
+     "leaning_full": {
+      "mean_brier": 0.8858919100000001
+     },
+     "leaning_sampled": {
+      "mean_brier": 0.3883067533333333
+     }
+    },
+    "sma_mean_brier": 0.05290369135368849,
+    "claims_at_moves": {
+     "supporting_move": 28,
+     "leaning_move": 61,
+     "other_side": 28,
+     "neutral": 36,
+     "no_direction": 14
+    }
+   }
+  }
+ },
+ "B3": {
+  "2024-09-12": {
+   "all ten documents": {
+    "documents": 10,
+    "gold_cut_supporting": 17,
+    "flows": {
+     "model leaning_cut": 11,
+     "model cut_supporting": 2,
+     "model neutral": 2,
+     "missed": 2
+    },
+    "gold_totals": {
+     "cut_supporting": 17,
+     "leaning_cut": 45
+    },
+    "model_totals": {
+     "cut_supporting": 2,
+     "leaning_cut": 47
+    }
+   },
+   "before the survey deadline": {
+    "documents": 7,
+    "gold_cut_supporting": 12,
+    "flows": {
+     "model cut_supporting": 1,
+     "model neutral": 2,
+     "model leaning_cut": 8,
+     "missed": 1
+    },
+    "gold_totals": {
+     "cut_supporting": 12,
+     "leaning_cut": 24
+    },
+    "model_totals": {
+     "cut_supporting": 1,
+     "leaning_cut": 34
+    }
+   }
+  },
+  "2024-10-17": {
+   "all ten documents": {
+    "documents": 10,
+    "gold_cut_supporting": 12,
+    "flows": {
+     "missed": 3,
+     "model leaning_cut": 5,
+     "model cut_supporting": 4
+    },
+    "gold_totals": {
+     "cut_supporting": 12,
+     "leaning_cut": 26
+    },
+    "model_totals": {
+     "cut_supporting": 5,
+     "leaning_cut": 24
+    }
+   },
+   "before the survey deadline": {
+    "documents": 7,
+    "gold_cut_supporting": 11,
+    "flows": {
+     "missed": 3,
+     "model leaning_cut": 4,
+     "model cut_supporting": 4
+    },
+    "gold_totals": {
+     "cut_supporting": 11,
+     "leaning_cut": 19
+    },
+    "model_totals": {
+     "cut_supporting": 5,
+     "leaning_cut": 19
+    }
+   }
+  }
+ }
+}

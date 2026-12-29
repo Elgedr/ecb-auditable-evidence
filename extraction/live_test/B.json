@@ -1,0 +1,61 @@
+{
+ "document_id": "doc_feedface0b",
+ "headline": "Invented: ECB policymakers lean towards a pause, sources say",
+ "sentences": [
+  {
+   "n": 1,
+   "paragraph": 0,
+   "text": "European Central Bank policymakers are increasingly inclined to keep interest rates unchanged at their next meeting, five sources familiar with the discussions said."
+  },
+  {
+   "n": 2,
+   "paragraph": 0,
+   "text": "Core inflation has proven stickier than expected, with services prices still rising at more than 4%, the sources said."
+  },
+  {
+   "n": 3,
+   "paragraph": 1,
+   "text": "Several policymakers worry that a further cut could revive price pressures while the labour market remains tight, one of the sources added."
+  },
+  {
+   "n": 4,
+   "paragraph": 1,
+   "text": "Unemployment held at a record low of 6.2% in January, official data showed."
+  },
+  {
+   "n": 5,
+   "paragraph": 3,
+   "text": "Governing Council member Paul Ostrander argued in a speech last week that the bank should wait for spring wage data before moving again."
+  },
+  {
+   "n": 6,
+   "paragraph": 3,
+   "text": "A pause would let us see whether the earlier cuts are still working their way through to lending, Ostrander said."
+  },
+  {
+   "n": 7,
+   "paragraph": 3,
+   "text": "Analysts at Meridian Bank forecast that the ECB will hold rates at its next meeting and cut in June."
+  },
+  {
+   "n": 8,
+   "paragraph": 4,
+   "text": "The ECB declined to comment."
+  },
+  {
+   "n": 9,
+   "paragraph": 4,
+   "text": "The euro was little changed against the dollar on Thursday."
+  }
+ ],
+ "headings": [
+  {
+   "paragraph": 2,
+   "text": "OUTLOOK"
+  }
+ ],
+ "sha256": "4ec1ef0bef4fb8f84422ca484cc8ecc7493756e484b03da5d2bb5a1fde3790df",
+ "pysbd": "0.3.4",
+ "cleaning_version": "invented",
+ "built_at": "2026-11-14T00:00:00Z"
+}

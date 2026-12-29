@@ -1,0 +1,12 @@
+.idea/
+.DS_Store
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Licensed LSEG / Reuters data and LSEG credentials: never commit.
+data/
+lseg-data.config.json
+
+# Local API keys: never commit.
+.env

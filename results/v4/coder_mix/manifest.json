@@ -1,0 +1,20 @@
+{
+ "command": "coder_mix",
+ "version": "v4",
+ "commit": "3b3df8cee09282bab939091eda9a62e507401041",
+ "files_sha256": {
+  "8.4_coder_mix.csv": "0b4df448d5a4ddad5ba7180bb4ed66b3d7a90bd3341ca03a7e7b4d8f0370e2fe",
+  "8.4_coder_mix.md": "3b19b66dfe477e03c5b06ec3d343c3000f5e8cd161683d50098eb58b59249618",
+  "README.md": "514d672ccd624dd3f39f29faec85b89ec83a2763df68ef1aa6fe0abb06bd74d1",
+  "coder_mix.json": "9a9a697110646034ebbd729ad58ec351c7da2a9b912833400cdf4a3cd9aa9f5f"
+ },
+ "run_id": "main-20261124T223051Z",
+ "second_sha256": "00d02535c99344c3d61d9ee5b738230b57029b23b9c8e311c480a4483659efdf",
+ "meetings": [
+  "2022-10-27",
+  "2024-07-18",
+  "2024-10-17",
+  "2026-09-10"
+ ],
+ "result_sha256": "9a9a697110646034ebbd729ad58ec351c7da2a9b912833400cdf4a3cd9aa9f5f"
+}

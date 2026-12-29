@@ -1,0 +1,28 @@
+{
+ "command": "rq2",
+ "version": "v4",
+ "commit": "3b3df8cee09282bab939091eda9a62e507401041",
+ "files_sha256": {
+  "8.3_all_rungs.csv": "a7ed5d8d90bc6c597de8d0e15ffff4d508d399246fac18ad16b006630a0be6ca",
+  "8.3_all_rungs.md": "8e0eeb1084f0bf82b90c008b7420d2eb666ee49980f3d72136bc52063955f08f",
+  "8.3_brier.csv": "9fd4cdd3323a0636305f155ca6fe3b194300a03de61660ea41f0ceed9875a297",
+  "8.3_brier.md": "3ed9edacda90daf20447db7fe4491ba8ec4d08c9c23e755974d52a7a810e4dba",
+  "8.3_by_meeting.csv": "b54dba71acf90f07c46efcea1df1e6738c8738cf256be1273b549b9e0945ec5a",
+  "8.3_by_meeting.md": "c5e4910685e4093ae2a0c5f57fcc21670fbb7071492c01b11bc7c8b6785199c9",
+  "8.3_criteria.csv": "feb39e387ddd97889687566ead20e2f17f3ef3ee051688859180c973df18922e",
+  "8.3_criteria.md": "3ae095c88282e804d3611c2d33876595103c4441c037a5191cc95f21e180a32d",
+  "8.3_extra_reruns.csv": "87738a7bd258930999e5781983309082fc199fedab91ecb6314a6c398b68b4f1",
+  "8.3_extra_reruns.md": "8770a70c3b9adb3a97c134ef79eb707a225f2b5323ac9cbede0bc5daed944ed2",
+  "README.md": "d0f2915b1f38f402d89b7a453085db92f787b55a2da6004c0eb6886eb9a6b865",
+  "rq2.json": "b99af3332c4e39bd2438bb1fb6f2f4586c6ed3d2694012588a8ecabc76dedfb2"
+ },
+ "run_id": "main-20261124T223051Z",
+ "rerun_id": "rerun-20261210T153136Z",
+ "result_sha256": "b99af3332c4e39bd2438bb1fb6f2f4586c6ed3d2694012588a8ecabc76dedfb2",
+ "rung2b_meetings": [
+  "2022-10-27",
+  "2024-07-18",
+  "2024-10-17",
+  "2026-09-10"
+ ]
+}

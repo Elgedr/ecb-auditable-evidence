@@ -1,0 +1,61 @@
+{
+ "document_id": "doc_feedface0a",
+ "headline": "Invented: ECB's Berg says rates should fall again as wage growth cools",
+ "sentences": [
+  {
+   "n": 1,
+   "paragraph": 0,
+   "text": "European Central Bank Governing Council member Anna Berg said on Tuesday the bank should lower its deposit rate again at its meeting on 12 March."
+  },
+  {
+   "n": 2,
+   "paragraph": 0,
+   "text": "Inflation is coming down faster than we projected, and it will be back at our target well before the end of next year, Berg told a business forum in Nordhavn."
+  },
+  {
+   "n": 3,
+   "paragraph": 1,
+   "text": "Wage growth in the euro zone slowed to 3.1% in the fourth quarter from 4.4% a year earlier, according to figures from the statistics office."
+  },
+  {
+   "n": 4,
+   "paragraph": 1,
+   "text": "Pay deals signed this winter point to further moderation, Berg said, adding that firms were absorbing higher labour costs in their margins."
+  },
+  {
+   "n": 5,
+   "paragraph": 3,
+   "text": "Economists polled by the news service expect the ECB to cut its deposit rate by 25 basis points next month."
+  },
+  {
+   "n": 6,
+   "paragraph": 3,
+   "text": "Money markets price roughly two more cuts this year."
+  },
+  {
+   "n": 7,
+   "paragraph": 4,
+   "text": "Berg, who heads the central bank of Nordland, has backed every cut since the easing cycle began."
+  },
+  {
+   "n": 8,
+   "paragraph": 4,
+   "text": "The forum was held in a hotel near the city's old harbour."
+  },
+  {
+   "n": 9,
+   "paragraph": 4,
+   "text": "She did not comment on the bank's balance sheet."
+  }
+ ],
+ "headings": [
+  {
+   "paragraph": 2,
+   "text": "MARKETS"
+  }
+ ],
+ "sha256": "1c469fdfc5e1df72410e7c882a3b2c1f3dc92110ad1a3bb8f7d1e5b1766e33cc",
+ "pysbd": "0.3.4",
+ "cleaning_version": "invented",
+ "built_at": "2026-11-14T00:00:00Z"
+}

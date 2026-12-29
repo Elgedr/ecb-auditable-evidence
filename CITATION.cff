@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite them as below."
+type: software
+title: "Online materials for the master's thesis “Structuring Pre-Meeting Commentary into Auditable Evidence: LLM-Assisted versus Manual Extraction for a Transparent Multicriteria Model of ECB Rate Decisions”"
+authors:
+  - family-names: Gedrojets
+    given-names: Ellina
+    affiliation: Tallinn University of Technology
+repository-code: "https://github.com/Elgedr/ecb-auditable-evidence"
+abstract: >-
+  The online materials for a master's thesis at Tallinn University of
+  Technology: the criteria, codebook, decision trees, protocols, prompts,
+  code and stored results. The thesis compares claims that a language model
+  extracted from Reuters commentary published before ECB Governing Council
+  meetings with claims coded by hand, and the rate decisions that a
+  transparent multicriteria model supports with each. The Reuters texts are
+  licensed and are not included. The code is under the MIT licence and the
+  other files are under CC BY 4.0; material from others keeps its owners'
+  terms (see the README).
+keywords:
+  - European Central Bank
+  - monetary policy
+  - large language models
+  - information extraction
+  - multicriteria decision analysis
+  - analytic hierarchy process
+  - reproducibility
+# The code is under MIT; the other files are under CC BY 4.0 (see the README).
+license: MIT

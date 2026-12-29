@@ -1,0 +1,17 @@
+{
+ "command": "stability",
+ "version": "v4",
+ "commit": "3b3df8cee09282bab939091eda9a62e507401041",
+ "files_sha256": {
+  "8.7_leakage.csv": "481aa5bd5900ba0cf7dc9ce72d81105c10ec68c4baddfe07f80326e57dac3ff5",
+  "8.7_leakage.md": "7fbe444ecfa8b2c92eedc5fa4ebfa554626bf403c04bf5ae4a801acf49b5b9c2",
+  "8.7_probe.csv": "dcb78eb380c91cd96d82cbc6f38b09463d4bb57207dae66fb0764c0540bd551e",
+  "8.7_probe.md": "14f1af45d3bea0894862a1a8745c7bfec2f9637bb31c1137a8d8e6c424344033",
+  "README.md": "9d28139c7ed95b4dfc4d489bc636a66bd557af511307b6d750b3c812c97b3264",
+  "stability.json": "769baee3a0bdad5a3480330c197fcfc991a2248e75d4d9bb74eb2e8a56d61026"
+ },
+ "run_id": "main-20261124T223051Z",
+ "rerun_id": "rerun-20261210T153136Z",
+ "dateblind_id": "date_blind-20261125T003109Z",
+ "result_sha256": "769baee3a0bdad5a3480330c197fcfc991a2248e75d4d9bb74eb2e8a56d61026"
+}

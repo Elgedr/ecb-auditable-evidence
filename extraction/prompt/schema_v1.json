@@ -1,0 +1,926 @@
+{
+  "type": "object",
+  "properties": {
+    "claims": {
+      "type": "array",
+      "items": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "verbatim_span": {
+                "type": "string"
+              },
+              "criterion": {
+                "type": "string",
+                "enum": [
+                  "A1"
+                ]
+              },
+              "tree_path": {
+                "type": "string",
+                "enum": [
+                  "L1.1 Above target > L2a.1 Persistent → hike_supporting",
+                  "L1.1 Above target > L2a.2 Temporary → neutral",
+                  "L1.1 Above target > L2a.3 Policy stance → hike_supporting",
+                  "L1.1 Above target > L2a.4 Risk only → leaning_hike",
+                  "L1.1 Above target > L2a.5 None stated → leaning_hike",
+                  "L1.2 Below target > L2b.1 Persistent → cut_supporting",
+                  "L1.2 Below target > L2b.2 Temporary → neutral",
+                  "L1.2 Below target > L2b.3 Policy stance → cut_supporting",
+                  "L1.2 Below target > L2b.4 Risk only → leaning_cut",
+                  "L1.2 Below target > L2b.5 None stated → leaning_cut",
+                  "L1.3 At target, on track, or as previously projected > L2c.1 Revised down → leaning_cut",
+                  "L1.3 At target, on track, or as previously projected > L2c.2 Revised up → leaning_hike",
+                  "L1.3 At target, on track, or as previously projected > L2c.3 Confirmed → neutral",
+                  "L1.4 Path asserted as uncertain or two-sided > L2d.1 Leans above target → leaning_hike",
+                  "L1.4 Path asserted as uncertain or two-sided > L2d.2 Leans below target → leaning_cut",
+                  "L1.4 Path asserted as uncertain or two-sided > L2d.3 No lean, or explicitly two-sided → neutral",
+                  "L1.5 No state asserted → no_direction",
+                  "L1.6 Falling or slowing, or at risk of slowing > L2e.1 Policy stance → cut_supporting",
+                  "L1.6 Falling or slowing, or at risk of slowing > L2e.2 Risk only → leaning_cut",
+                  "L1.6 Falling or slowing, or at risk of slowing > L2e.3 None stated → leaning_cut",
+                  "L1.7 Rising or accelerating, or at risk of rising > L2f.1 Policy stance → hike_supporting",
+                  "L1.7 Rising or accelerating, or at risk of rising > L2f.2 Risk only → leaning_hike",
+                  "L1.7 Rising or accelerating, or at risk of rising > L2f.3 None stated → leaning_hike",
+                  "L1.8 Away from target, side not stated → no_direction"
+                ]
+              },
+              "attribution_type": {
+                "type": "string",
+                "enum": [
+                  "ecb_institutional",
+                  "ecb_board_named",
+                  "ecb_governor_named",
+                  "ecb_source_unnamed",
+                  "external_named",
+                  "external_unnamed",
+                  "journalist"
+                ]
+              },
+              "forced_branch": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "verbatim_span",
+              "criterion",
+              "tree_path",
+              "attribution_type",
+              "forced_branch"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "verbatim_span": {
+                "type": "string"
+              },
+              "criterion": {
+                "type": "string",
+                "enum": [
+                  "A2"
+                ]
+              },
+              "tree_path": {
+                "type": "string",
+                "enum": [
+                  "L1.1 Elevated, rising, or persistent above target or at risk of rising > L2a.1 Broad-based → hike_supporting",
+                  "L1.1 Elevated, rising, or persistent above target or at risk of rising > L2a.2 Risk only → leaning_hike",
+                  "L1.1 Elevated, rising, or persistent above target or at risk of rising > L2a.3 Offset → neutral",
+                  "L1.1 Elevated, rising, or persistent above target or at risk of rising > L2a.4 Policy stance → hike_supporting",
+                  "L1.1 Elevated, rising, or persistent above target or at risk of rising > L2a.5 Single measure, breadth not stated → leaning_hike",
+                  "L1.2 Declining or easing, or at risk of declining > L2b.1 Broad-based → cut_supporting",
+                  "L1.2 Declining or easing, or at risk of declining > L2b.2 Offset → neutral",
+                  "L1.2 Declining or easing, or at risk of declining > L2b.3 Risk only → leaning_cut",
+                  "L1.2 Declining or easing, or at risk of declining > L2b.4 Policy stance → cut_supporting",
+                  "L1.2 Declining or easing, or at risk of declining > L2b.5 Single measure, or partial breadth → leaning_cut",
+                  "L1.3 Consistent with target → neutral",
+                  "L1.4 Measures diverging > L2c.1 Balance leans towards elevated → leaning_hike",
+                  "L1.4 Measures diverging > L2c.2 Balance leans towards declining → leaning_cut",
+                  "L1.4 Measures diverging > L2c.3 No balance stated, or explicitly mixed → neutral",
+                  "L1.5 No state asserted → no_direction"
+                ]
+              },
+              "attribution_type": {
+                "type": "string",
+                "enum": [
+                  "ecb_institutional",
+                  "ecb_board_named",
+                  "ecb_governor_named",
+                  "ecb_source_unnamed",
+                  "external_named",
+                  "external_unnamed",
+                  "journalist"
+                ]
+              },
+              "forced_branch": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "verbatim_span",
+              "criterion",
+              "tree_path",
+              "attribution_type",
+              "forced_branch"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "verbatim_span": {
+                "type": "string"
+              },
+              "criterion": {
+                "type": "string",
+                "enum": [
+                  "A3"
+                ]
+              },
+              "tree_path": {
+                "type": "string",
+                "enum": [
+                  "L1.1 Anchored at or around target → neutral",
+                  "L1.2 Above target, rising, or at risk of de-anchoring upward > L2a.1 Actual → hike_supporting",
+                  "L1.2 Above target, rising, or at risk of de-anchoring upward > L2a.2 Risk, with a policy response stated → hike_supporting",
+                  "L1.2 Above target, rising, or at risk of de-anchoring upward > L2a.3 Offset → neutral",
+                  "L1.2 Above target, rising, or at risk of de-anchoring upward > L2a.4 Risk only, no response stated → leaning_hike",
+                  "L1.3 Below target, falling, or at risk of de-anchoring downward > L2b.1 Actual → cut_supporting",
+                  "L1.3 Below target, falling, or at risk of de-anchoring downward > L2b.2 Risk, with a policy response stated → cut_supporting",
+                  "L1.3 Below target, falling, or at risk of de-anchoring downward > L2b.3 Offset → neutral",
+                  "L1.3 Below target, falling, or at risk of de-anchoring downward > L2b.4 Risk only, no response stated → leaning_cut",
+                  "L1.4 De-anchoring asserted, direction not stated → no_direction",
+                  "L1.5 No state asserted → no_direction"
+                ]
+              },
+              "attribution_type": {
+                "type": "string",
+                "enum": [
+                  "ecb_institutional",
+                  "ecb_board_named",
+                  "ecb_governor_named",
+                  "ecb_source_unnamed",
+                  "external_named",
+                  "external_unnamed",
+                  "journalist"
+                ]
+              },
+              "forced_branch": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "verbatim_span",
+              "criterion",
+              "tree_path",
+              "attribution_type",
+              "forced_branch"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "verbatim_span": {
+                "type": "string"
+              },
+              "criterion": {
+                "type": "string",
+                "enum": [
+                  "A4"
+                ]
+              },
+              "tree_path": {
+                "type": "string",
+                "enum": [
+                  "L1.1 Strong, expanding, or overheating > L2a.1 Inflationary → hike_supporting",
+                  "L1.1 Strong, expanding, or overheating > L2a.2 Offset → neutral",
+                  "L1.1 Strong, expanding, or overheating > L2a.3 Policy stance → hike_supporting",
+                  "L1.1 Strong, expanding, or overheating > L2a.4 Risk only → leaning_hike",
+                  "L1.1 Strong, expanding, or overheating > L2a.5 None stated → leaning_hike",
+                  "L1.2 Weak, contracting, or slowing > L2b.1 Disinflationary → cut_supporting",
+                  "L1.2 Weak, contracting, or slowing > L2b.2 Offset → neutral",
+                  "L1.2 Weak, contracting, or slowing > L2b.3 Policy stance → cut_supporting",
+                  "L1.2 Weak, contracting, or slowing > L2b.4 Risk only → leaning_cut",
+                  "L1.2 Weak, contracting, or slowing > L2b.5 None stated → leaning_cut",
+                  "L1.3 At potential, or stable → neutral",
+                  "L1.4 State asserted as uncertain or disputed > L2c.1 Leans towards strong → leaning_hike",
+                  "L1.4 State asserted as uncertain or disputed > L2c.2 Leans towards weak → leaning_cut",
+                  "L1.4 State asserted as uncertain or disputed > L2c.3 No lean, or explicitly two-sided → neutral",
+                  "L1.5 No state asserted → no_direction"
+                ]
+              },
+              "attribution_type": {
+                "type": "string",
+                "enum": [
+                  "ecb_institutional",
+                  "ecb_board_named",
+                  "ecb_governor_named",
+                  "ecb_source_unnamed",
+                  "external_named",
+                  "external_unnamed",
+                  "journalist"
+                ]
+              },
+              "forced_branch": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "verbatim_span",
+              "criterion",
+              "tree_path",
+              "attribution_type",
+              "forced_branch"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "verbatim_span": {
+                "type": "string"
+              },
+              "criterion": {
+                "type": "string",
+                "enum": [
+                  "A5"
+                ]
+              },
+              "tree_path": {
+                "type": "string",
+                "enum": [
+                  "L1.1 Elevated or increasing > L2a.1 Inflationary → hike_supporting",
+                  "L1.1 Elevated or increasing > L2a.2 Offset → neutral",
+                  "L1.1 Elevated or increasing > L2a.3 Policy stance → hike_supporting",
+                  "L1.1 Elevated or increasing > L2a.4 Risk only → leaning_hike",
+                  "L1.1 Elevated or increasing > L2a.5 None stated → leaning_hike",
+                  "L1.2 Moderating or easing > L2b.1 Disinflationary → cut_supporting",
+                  "L1.2 Moderating or easing > L2b.2 Not yet transmitted → leaning_cut",
+                  "L1.2 Moderating or easing > L2b.3 Offset → neutral",
+                  "L1.2 Moderating or easing > L2b.4 Policy stance → cut_supporting",
+                  "L1.2 Moderating or easing > L2b.5 Risk only → leaning_cut",
+                  "L1.2 Moderating or easing > L2b.6 None stated → leaning_cut",
+                  "L1.3 Stable, or explicitly balanced → neutral",
+                  "L1.4 Both elevated and moderating > L2b.1 Disinflationary → cut_supporting",
+                  "L1.4 Both elevated and moderating > L2b.2 Not yet transmitted → leaning_cut",
+                  "L1.4 Both elevated and moderating > L2b.3 Offset → neutral",
+                  "L1.4 Both elevated and moderating > L2b.4 Policy stance → cut_supporting",
+                  "L1.4 Both elevated and moderating > L2b.5 Risk only → leaning_cut",
+                  "L1.4 Both elevated and moderating > L2b.6 None stated → leaning_cut",
+                  "L1.5 State asserted as uncertain or disputed > L2c.1 Leans towards elevated → leaning_hike",
+                  "L1.5 State asserted as uncertain or disputed > L2c.2 Leans towards moderating → leaning_cut",
+                  "L1.5 State asserted as uncertain or disputed > L2c.3 No lean, or explicitly two-sided → neutral",
+                  "L1.6 No state asserted → no_direction"
+                ]
+              },
+              "attribution_type": {
+                "type": "string",
+                "enum": [
+                  "ecb_institutional",
+                  "ecb_board_named",
+                  "ecb_governor_named",
+                  "ecb_source_unnamed",
+                  "external_named",
+                  "external_unnamed",
+                  "journalist"
+                ]
+              },
+              "forced_branch": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "verbatim_span",
+              "criterion",
+              "tree_path",
+              "attribution_type",
+              "forced_branch"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "verbatim_span": {
+                "type": "string"
+              },
+              "criterion": {
+                "type": "string",
+                "enum": [
+                  "A6"
+                ]
+              },
+              "tree_path": {
+                "type": "string",
+                "enum": [
+                  "L1.1 A shock raising inflation > L2a.1 Second-round effects or persistence asserted → hike_supporting",
+                  "L1.1 A shock raising inflation > L2a.2 First-round only, or temporary → neutral",
+                  "L1.1 A shock raising inflation > L2a.3 Policy stance → hike_supporting",
+                  "L1.1 A shock raising inflation > L2a.4 Risk only → leaning_hike",
+                  "L1.1 A shock raising inflation > L2a.5 None stated → leaning_hike",
+                  "L1.2 A shock lowering inflation > L2b.1 Second-round effects or persistence asserted → cut_supporting",
+                  "L1.2 A shock lowering inflation > L2b.2 First-round only, or temporary → neutral",
+                  "L1.2 A shock lowering inflation > L2b.3 Policy stance → cut_supporting",
+                  "L1.2 A shock lowering inflation > L2b.4 Risk only → leaning_cut",
+                  "L1.2 A shock lowering inflation > L2b.5 None stated → leaning_cut",
+                  "L1.3 A shock present, its inflationary effect denied or contained → neutral",
+                  "L1.4 Attribution of inflation to supply or demand > L2c.1 Supply-side → leaning_cut",
+                  "L1.4 Attribution of inflation to supply or demand > L2c.2 Demand-side → leaning_hike",
+                  "L1.4 Attribution of inflation to supply or demand > L2c.3 Both, or no attribution stated as dominant → neutral",
+                  "L1.5 Doctrine only → no_direction",
+                  "L1.6 No shock claim → no_direction"
+                ]
+              },
+              "attribution_type": {
+                "type": "string",
+                "enum": [
+                  "ecb_institutional",
+                  "ecb_board_named",
+                  "ecb_governor_named",
+                  "ecb_source_unnamed",
+                  "external_named",
+                  "external_unnamed",
+                  "journalist"
+                ]
+              },
+              "forced_branch": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "verbatim_span",
+              "criterion",
+              "tree_path",
+              "attribution_type",
+              "forced_branch"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "verbatim_span": {
+                "type": "string"
+              },
+              "criterion": {
+                "type": "string",
+                "enum": [
+                  "A7"
+                ]
+              },
+              "tree_path": {
+                "type": "string",
+                "enum": [
+                  "L1.1 An external development raising euro area inflation > L2a.1 Effect asserted as occurring → hike_supporting",
+                  "L1.1 An external development raising euro area inflation > L2a.2 Offset → neutral",
+                  "L1.1 An external development raising euro area inflation > L2a.3 Policy stance → hike_supporting",
+                  "L1.1 An external development raising euro area inflation > L2a.4 Risk only → leaning_hike",
+                  "L1.1 An external development raising euro area inflation > L2a.5 None stated → leaning_hike",
+                  "L1.2 An external development lowering euro area inflation > L2b.1 Effect asserted as occurring → cut_supporting",
+                  "L1.2 An external development lowering euro area inflation > L2b.2 Offset → neutral",
+                  "L1.2 An external development lowering euro area inflation > L2b.3 Policy stance → cut_supporting",
+                  "L1.2 An external development lowering euro area inflation > L2b.4 Risk only → leaning_cut",
+                  "L1.2 An external development lowering euro area inflation > L2b.5 None stated → leaning_cut",
+                  "L1.3 External conditions present, effect on the euro area denied or contained → neutral",
+                  "L1.4 External conditions asserted as uncertain or two-sided > L2c.1 Leans towards raising inflation → leaning_hike",
+                  "L1.4 External conditions asserted as uncertain or two-sided > L2c.2 Leans towards lowering inflation → leaning_cut",
+                  "L1.4 External conditions asserted as uncertain or two-sided > L2c.3 No lean, or explicitly two-sided → neutral",
+                  "L1.5 No state asserted → no_direction"
+                ]
+              },
+              "attribution_type": {
+                "type": "string",
+                "enum": [
+                  "ecb_institutional",
+                  "ecb_board_named",
+                  "ecb_governor_named",
+                  "ecb_source_unnamed",
+                  "external_named",
+                  "external_unnamed",
+                  "journalist"
+                ]
+              },
+              "forced_branch": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "verbatim_span",
+              "criterion",
+              "tree_path",
+              "attribution_type",
+              "forced_branch"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "verbatim_span": {
+                "type": "string"
+              },
+              "criterion": {
+                "type": "string",
+                "enum": [
+                  "A8"
+                ]
+              },
+              "tree_path": {
+                "type": "string",
+                "enum": [
+                  "L1.1 Expansionary, or adding to price pressure > L2a.1 Effect asserted as occurring → hike_supporting",
+                  "L1.1 Expansionary, or adding to price pressure > L2a.2 Offset → neutral",
+                  "L1.1 Expansionary, or adding to price pressure > L2a.3 Policy stance → hike_supporting",
+                  "L1.1 Expansionary, or adding to price pressure > L2a.4 Risk only → leaning_hike",
+                  "L1.1 Expansionary, or adding to price pressure > L2a.5 None stated → leaning_hike",
+                  "L1.2 Contractionary, or subtracting from price pressure > L2b.1 Effect asserted as occurring → cut_supporting",
+                  "L1.2 Contractionary, or subtracting from price pressure > L2b.2 Offset → neutral",
+                  "L1.2 Contractionary, or subtracting from price pressure > L2b.3 Policy stance → cut_supporting",
+                  "L1.2 Contractionary, or subtracting from price pressure > L2b.4 Risk only → leaning_cut",
+                  "L1.2 Contractionary, or subtracting from price pressure > L2b.5 None stated → leaning_cut",
+                  "L1.3 Fiscal effect asserted as limited, delayed, or offset → neutral",
+                  "L1.4 Fiscal stance or its effects asserted as uncertain > L2c.1 Leans expansionary → leaning_hike",
+                  "L1.4 Fiscal stance or its effects asserted as uncertain > L2c.2 Leans contractionary → leaning_cut",
+                  "L1.4 Fiscal stance or its effects asserted as uncertain > L2c.3 No lean, or explicitly two-sided → neutral",
+                  "L1.5 No state asserted → no_direction"
+                ]
+              },
+              "attribution_type": {
+                "type": "string",
+                "enum": [
+                  "ecb_institutional",
+                  "ecb_board_named",
+                  "ecb_governor_named",
+                  "ecb_source_unnamed",
+                  "external_named",
+                  "external_unnamed",
+                  "journalist"
+                ]
+              },
+              "forced_branch": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "verbatim_span",
+              "criterion",
+              "tree_path",
+              "attribution_type",
+              "forced_branch"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "verbatim_span": {
+                "type": "string"
+              },
+              "criterion": {
+                "type": "string",
+                "enum": [
+                  "B1"
+                ]
+              },
+              "tree_path": {
+                "type": "string",
+                "enum": [
+                  "L1.1 More restrictive than assumed, or restriction still to come > L2a.1 Inflation effect → cut_supporting",
+                  "L1.1 More restrictive than assumed, or restriction still to come > L2a.2 Offset → neutral",
+                  "L1.1 More restrictive than assumed, or restriction still to come > L2a.3 Policy stance → cut_supporting",
+                  "L1.1 More restrictive than assumed, or restriction still to come > L2a.4 Risk only → leaning_cut",
+                  "L1.1 More restrictive than assumed, or restriction still to come > L2a.5 None stated → leaning_cut",
+                  "L1.2 Less restrictive than assumed, or restriction fading > L2b.1 Inflation effect → hike_supporting",
+                  "L1.2 Less restrictive than assumed, or restriction fading > L2b.2 Offset → neutral",
+                  "L1.2 Less restrictive than assumed, or restriction fading > L2b.3 Policy stance → hike_supporting",
+                  "L1.2 Less restrictive than assumed, or restriction fading > L2b.4 Risk only → leaning_hike",
+                  "L1.2 Less restrictive than assumed, or restriction fading > L2b.5 None stated → leaning_hike",
+                  "L1.3 Transmission or conditions as expected → neutral",
+                  "L1.4 Restrictiveness asserted as uncertain or disputed > L2c.1 Leans more restrictive → leaning_cut",
+                  "L1.4 Restrictiveness asserted as uncertain or disputed > L2c.2 Leans less restrictive → leaning_hike",
+                  "L1.4 Restrictiveness asserted as uncertain or disputed > L2c.3 No lean, or explicitly two-sided → neutral",
+                  "L1.5 Method or measurement only → no_direction",
+                  "L1.6 No state asserted → no_direction"
+                ]
+              },
+              "attribution_type": {
+                "type": "string",
+                "enum": [
+                  "ecb_institutional",
+                  "ecb_board_named",
+                  "ecb_governor_named",
+                  "ecb_source_unnamed",
+                  "external_named",
+                  "external_unnamed",
+                  "journalist"
+                ]
+              },
+              "forced_branch": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "verbatim_span",
+              "criterion",
+              "tree_path",
+              "attribution_type",
+              "forced_branch"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "verbatim_span": {
+                "type": "string"
+              },
+              "criterion": {
+                "type": "string",
+                "enum": [
+                  "B3"
+                ]
+              },
+              "tree_path": {
+                "type": "string",
+                "enum": [
+                  "L1.1 Divergence widening, or fragmentation emerging > L2a.1 Constrains rate policy → cut_supporting",
+                  "L1.1 Divergence widening, or fragmentation emerging > L2a.2 Addressed by instrument → neutral",
+                  "L1.1 Divergence widening, or fragmentation emerging > L2a.3 Risk only → leaning_cut",
+                  "L1.1 Divergence widening, or fragmentation emerging > L2a.4 None stated → leaning_cut",
+                  "L1.2 Divergence narrowing, or fragmentation contained > L2b.1 Removes a constraint → leaning_hike",
+                  "L1.2 Divergence narrowing, or fragmentation contained > L2b.2 None stated → neutral",
+                  "L1.3 Fragmentation addressed by a dedicated instrument → no_direction",
+                  "L1.4 No state asserted → no_direction"
+                ]
+              },
+              "attribution_type": {
+                "type": "string",
+                "enum": [
+                  "ecb_institutional",
+                  "ecb_board_named",
+                  "ecb_governor_named",
+                  "ecb_source_unnamed",
+                  "external_named",
+                  "external_unnamed",
+                  "journalist"
+                ]
+              },
+              "forced_branch": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "verbatim_span",
+              "criterion",
+              "tree_path",
+              "attribution_type",
+              "forced_branch"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "verbatim_span": {
+                "type": "string"
+              },
+              "criterion": {
+                "type": "string",
+                "enum": [
+                  "B4"
+                ]
+              },
+              "tree_path": {
+                "type": "string",
+                "enum": [
+                  "L1.1 Stress, vulnerability build-up, or a tail risk materialising > L2a.1 Disinflationary → cut_supporting",
+                  "L1.1 Stress, vulnerability build-up, or a tail risk materialising > L2a.2 Constrains tightening → cut_supporting",
+                  "L1.1 Stress, vulnerability build-up, or a tail risk materialising > L2a.3 Offset → neutral",
+                  "L1.1 Stress, vulnerability build-up, or a tail risk materialising > L2a.4 Risk only → leaning_cut",
+                  "L1.1 Stress, vulnerability build-up, or a tail risk materialising > L2a.5 None stated → leaning_cut",
+                  "L1.2 Resilience, or vulnerabilities contained > L2b.1 Removes a constraint → leaning_hike",
+                  "L1.2 Resilience, or vulnerabilities contained > L2b.2 None stated → neutral",
+                  "L1.3 The response assigned to macroprudential policy → no_direction",
+                  "L1.4 No state asserted → no_direction"
+                ]
+              },
+              "attribution_type": {
+                "type": "string",
+                "enum": [
+                  "ecb_institutional",
+                  "ecb_board_named",
+                  "ecb_governor_named",
+                  "ecb_source_unnamed",
+                  "external_named",
+                  "external_unnamed",
+                  "journalist"
+                ]
+              },
+              "forced_branch": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "verbatim_span",
+              "criterion",
+              "tree_path",
+              "attribution_type",
+              "forced_branch"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "verbatim_span": {
+                "type": "string"
+              },
+              "criterion": {
+                "type": "string",
+                "enum": [
+                  "B5"
+                ]
+              },
+              "tree_path": {
+                "type": "string",
+                "enum": [
+                  "L1.1 Strong, accelerating, or above reference value > L2a.1 Inflationary, or vulnerability build-up → hike_supporting",
+                  "L1.1 Strong, accelerating, or above reference value > L2a.2 Offset → neutral",
+                  "L1.1 Strong, accelerating, or above reference value > L2a.3 Policy stance → hike_supporting",
+                  "L1.1 Strong, accelerating, or above reference value > L2a.4 Risk only → leaning_hike",
+                  "L1.1 Strong, accelerating, or above reference value > L2a.5 None stated → leaning_hike",
+                  "L1.2 Weak, decelerating, or contracting > L2b.1 Disinflationary → cut_supporting",
+                  "L1.2 Weak, decelerating, or contracting > L2b.2 Offset → neutral",
+                  "L1.2 Weak, decelerating, or contracting > L2b.3 Policy stance → cut_supporting",
+                  "L1.2 Weak, decelerating, or contracting > L2b.4 Risk only → leaning_cut",
+                  "L1.2 Weak, decelerating, or contracting > L2b.5 None stated → leaning_cut",
+                  "L1.3 Stable, or growing at a normal pace → neutral",
+                  "L1.4 Figure reported without characterisation → no_direction",
+                  "L1.5 No state asserted → no_direction"
+                ]
+              },
+              "attribution_type": {
+                "type": "string",
+                "enum": [
+                  "ecb_institutional",
+                  "ecb_board_named",
+                  "ecb_governor_named",
+                  "ecb_source_unnamed",
+                  "external_named",
+                  "external_unnamed",
+                  "journalist"
+                ]
+              },
+              "forced_branch": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "verbatim_span",
+              "criterion",
+              "tree_path",
+              "attribution_type",
+              "forced_branch"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "verbatim_span": {
+                "type": "string"
+              },
+              "criterion": {
+                "type": "string",
+                "enum": [
+                  "B6"
+                ]
+              },
+              "tree_path": {
+                "type": "string",
+                "enum": [
+                  "L1.1 Weakening or depreciating > L2a.1 Inflationary → hike_supporting",
+                  "L1.1 Weakening or depreciating > L2a.2 Offset → neutral",
+                  "L1.1 Weakening or depreciating > L2a.3 Policy stance → hike_supporting",
+                  "L1.1 Weakening or depreciating > L2a.4 Risk only → leaning_hike",
+                  "L1.1 Weakening or depreciating > L2a.5 None stated → leaning_hike",
+                  "L1.2 Strengthening or appreciating > L2b.1 Disinflationary → cut_supporting",
+                  "L1.2 Strengthening or appreciating > L2b.2 Offset → neutral",
+                  "L1.2 Strengthening or appreciating > L2b.3 Policy stance → cut_supporting",
+                  "L1.2 Strengthening or appreciating > L2b.4 Risk only → leaning_cut",
+                  "L1.2 Strengthening or appreciating > L2b.5 None stated → leaning_cut",
+                  "L1.3 Stable → neutral",
+                  "L1.4 Movement asserted without direction → no_direction",
+                  "L1.5 No state asserted → no_direction"
+                ]
+              },
+              "attribution_type": {
+                "type": "string",
+                "enum": [
+                  "ecb_institutional",
+                  "ecb_board_named",
+                  "ecb_governor_named",
+                  "ecb_source_unnamed",
+                  "external_named",
+                  "external_unnamed",
+                  "journalist"
+                ]
+              },
+              "forced_branch": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "verbatim_span",
+              "criterion",
+              "tree_path",
+              "attribution_type",
+              "forced_branch"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "verbatim_span": {
+                "type": "string"
+              },
+              "criterion": {
+                "type": "string",
+                "enum": [
+                  "C1"
+                ]
+              },
+              "tree_path": {
+                "type": "string",
+                "enum": [
+                  "L1.1 More restriction > L2a.1 Force, urgency, or a larger move → hike_supporting",
+                  "L1.1 More restriction > L2a.2 Measured, gradual, or the smaller move → leaning_hike",
+                  "L1.1 More restriction > L2a.3 None stated → leaning_hike",
+                  "L1.2 Less restriction > L2b.1 Force, urgency, or a larger move → cut_supporting",
+                  "L1.2 Less restriction > L2b.2 Measured, gradual, or the smaller move → leaning_cut",
+                  "L1.2 Less restriction > L2b.3 None stated → leaning_cut",
+                  "L1.3 Maintain the present stance → neutral",
+                  "L1.4 Procedure only → no_direction",
+                  "L1.5 No stance claim → no_direction"
+                ]
+              },
+              "attribution_type": {
+                "type": "string",
+                "enum": [
+                  "ecb_institutional",
+                  "ecb_board_named",
+                  "ecb_governor_named",
+                  "ecb_source_unnamed",
+                  "external_named",
+                  "external_unnamed",
+                  "journalist"
+                ]
+              },
+              "forced_branch": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "verbatim_span",
+              "criterion",
+              "tree_path",
+              "attribution_type",
+              "forced_branch"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "verbatim_span": {
+                "type": "string"
+              },
+              "criterion": {
+                "type": "string",
+                "enum": [
+                  "C2"
+                ]
+              },
+              "tree_path": {
+                "type": "string",
+                "enum": [
+                  "L1.1 Risks skewed to the upside > L2a.1 Response asserted as required → hike_supporting",
+                  "L1.1 Risks skewed to the upside > L2a.2 Offset → neutral",
+                  "L1.1 Risks skewed to the upside > L2a.3 Observed without consequence → leaning_hike",
+                  "L1.2 Risks skewed to the downside > L2b.1 Response asserted as required → cut_supporting",
+                  "L1.2 Risks skewed to the downside > L2b.2 Offset → neutral",
+                  "L1.2 Risks skewed to the downside > L2b.3 Observed without consequence → leaning_cut",
+                  "L1.3 Risks balanced or two-sided → neutral",
+                  "L1.4 The level of uncertainty → neutral",
+                  "L1.5 Uncertainty about a specific variable or estimate → no_direction",
+                  "L1.6 No state asserted → no_direction"
+                ]
+              },
+              "attribution_type": {
+                "type": "string",
+                "enum": [
+                  "ecb_institutional",
+                  "ecb_board_named",
+                  "ecb_governor_named",
+                  "ecb_source_unnamed",
+                  "external_named",
+                  "external_unnamed",
+                  "journalist"
+                ]
+              },
+              "forced_branch": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "verbatim_span",
+              "criterion",
+              "tree_path",
+              "attribution_type",
+              "forced_branch"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "verbatim_span": {
+                "type": "string"
+              },
+              "criterion": {
+                "type": "string",
+                "enum": [
+                  "other"
+                ]
+              },
+              "tree_path": {
+                "type": "string",
+                "enum": [
+                  ""
+                ]
+              },
+              "attribution_type": {
+                "type": "string",
+                "enum": [
+                  "ecb_institutional",
+                  "ecb_board_named",
+                  "ecb_governor_named",
+                  "ecb_source_unnamed",
+                  "external_named",
+                  "external_unnamed",
+                  "journalist"
+                ]
+              },
+              "forced_branch": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "verbatim_span",
+              "criterion",
+              "tree_path",
+              "attribution_type",
+              "forced_branch"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      }
+    },
+    "exclusions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "verbatim_span": {
+            "type": "string"
+          },
+          "reason": {
+            "type": "string",
+            "enum": [
+              "market or analyst expectation of the rate path or decision",
+              "Reuters poll",
+              "refusal to comment (§8 count)",
+              "other"
+            ]
+          }
+        },
+        "required": [
+          "verbatim_span",
+          "reason"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "claims",
+    "exclusions"
+  ],
+  "additionalProperties": false
+}
