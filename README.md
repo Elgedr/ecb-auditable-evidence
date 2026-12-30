@@ -1,5 +1,7 @@
 # ecb-auditable-evidence
 
+[![DOI](https://zenodo.org/badge/github/1506342604.svg)](https://doi.org/10.5281/zenodo.25807102)
+
 The online materials for the master's thesis *Structuring Pre-Meeting Commentary into Auditable Evidence: LLM-Assisted versus Manual Extraction for a Transparent Multicriteria Model of ECB Rate Decisions* (Ellina Gedrojets, Tallinn University of Technology, 2027; supervisor Innar Liiv).
 
 The thesis prints an example tree, the uses of language models and the main results. Everything else it refers to is here.
